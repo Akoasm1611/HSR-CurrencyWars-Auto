@@ -23,6 +23,8 @@
 
 <img width="1332" height="855" alt="屏幕截图 2026-12-21 020249" src="https://github.com/user-attachments/assets/8c180ea4-d2b6-455c-8643-a33c2192f2be" />
 
+<img width="1335" height="854" alt="屏幕截图 2026-12-21 020309" src="https://github.com/user-attachments/assets/2adf1009-2ef0-4b5a-84d2-b0beb639e5f9" />
+
 ## 发布版 exe
 
 打包好的单文件程序：
@@ -67,7 +69,7 @@
 
 ## 账号工作台（v3.2 米游社扫码登录）
 
-![账号工作台（演示数据）](docs/account_workbench.png)
+<img width="1334" height="850" alt="屏幕截图 2026-12-21 020344" src="https://github.com/user-attachments/assets/0844e3ef-61dd-495c-a8fe-f5bd3babf46e" />
 
 ### 登录方式
 
@@ -132,8 +134,6 @@
 - 托盘图标使用程序原创图标；系统限制 `ChangeWindowMessageFilterEx` 时会降级处理。
 
 ### 账号工作台说明（米游社 retcode 10035）
-
-<img width="1334" height="850" alt="屏幕截图 2026-12-21 020344" src="https://github.com/user-attachments/assets/f2658425-af77-4d48-8a55-29e062f9c00c" />
 
 - v3.5 把设备指纹请求对齐当前 gsuid_core / StarRailUID 的 Android getFp 负载，并把获取到的指纹随 DPAPI 会话保存，避免每次启动都换一个设备指纹。
 - `10035 / 10041 / 5003 / 1034` 属于米游社的人机验证/风控挑战（Geetest），不是登录失效。当前无法在程序内自动完成验证；会显示可操作提示，并在有本地缓存时继续展示缓存，不弹阻塞对话框。
