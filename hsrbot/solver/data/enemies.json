@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "data_version": "2026.12.20-stage0",
+  "record_kind": "enemy",
+  "game_version": "milestone fixture v1 (not a game enemy)",
+  "sources": {
+    "fixture": {
+      "type": "hand_authored_milestone_fixture",
+      "retrieved_at": "2026-12-20",
+      "note": "确定性训练目标；仅用于验证求解器，不是米哈游官方敌人数据。所有字段值均为 fixture 定义值。"
+    }
+  },
+  "records": {
+    "training_v1": {
+      "id": "training_v1",
+      "kind": "enemy",
+      "name": "训练目标",
+      "level": 80,
+      "max_hp": 1000000.0,
+      "defense": 1000.0,
+      "defense_formula_level": 80,
+      "resistances": {
+        "physical": 0.0,
+        "fire": 0.0,
+        "ice": 0.0,
+        "lightning": 0.0,
+        "wind": 0.0,
+        "quantum": 0.0,
+        "imaginary": 0.0
+      },
+      "weakness": [
+        "fire"
+      ],
+      "toughness": 120.0,
+      "toughness_max": 120.0,
+      "speed": 100.0,
+      "phase": "phase1",
+      "phases": [],
+      "summons": [],
+      "action_profile_id": "basic_attack",
+      "actions": {
+        "basic_attack": {
+          "name": "普通攻击",
+          "target": "first_alive_unit",
+          "damage_multiplier": 1.0,
+          "damage_stat": "attack",
+          "phase_change": null,
+          "summon": null
+        }
+      },
+      "source": {
+        "type": "hand_authored_milestone_fixture",
+        "record_id": "training_v1",
+        "retrieved_at": "2026-12-20"
+      }
+    }
+  }
+}

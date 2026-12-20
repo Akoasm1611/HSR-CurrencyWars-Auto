@@ -1,0 +1,4222 @@
+{
+  "schema_version": "1.0.0",
+  "data_version": "2026.12.20-stage0",
+  "record_kind": "character",
+  "game_version": "StarRailRes master 03907e798b46f9eb109a1f882055cdf49ce3d374 (2026-11-11T16:07:35Z)",
+  "license_notice": "Derived from Mar-7th/StarRailRes (AGPL-3.0); game names and numeric data belong to their respective rights holders. See docs/SOLVER_SCHEMA.md.",
+  "sources": {
+    "starrailres": {
+      "repository": "https://github.com/Mar-7th/StarRailRes",
+      "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+      "commit_date": "2026-11-11T16:07:35Z",
+      "retrieved_at": "2026-12-20",
+      "license": "AGPL-3.0",
+      "url_template": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/{file}"
+    },
+    "energy_generic": {
+      "type": "external_reference",
+      "url": "https://wiki.hoyolab.com/pc/hsr/entry/1246?lang=en-us",
+      "note": "通用能量恢复：普攻20 / 战技30 / 终结技5；四名里程碑角色均按此通用值录入；能量恢复效率等账号面板另计。战技/普攻/终结技回能可被充能效率修正。"
+    }
+  },
+  "records": {
+    "1003": {
+      "id": "1003",
+      "kind": "character",
+      "name": "姬子",
+      "rarity": 5,
+      "path": "erudition",
+      "element": "fire",
+      "max_energy": 120,
+      "skill_variants": {
+        "base": {
+          "skills": {
+            "100301": {
+              "skill_id": "100301",
+              "name": "武装调律",
+              "type": "basic",
+              "type_text": "普攻",
+              "effect": "SingleAttack",
+              "effect_text": "单攻",
+              "max_level": 10,
+              "params": [
+                [
+                  0.5
+                ],
+                [
+                  0.6
+                ],
+                [
+                  0.7
+                ],
+                [
+                  0.8
+                ],
+                [
+                  0.9
+                ],
+                [
+                  1
+                ],
+                [
+                  1.1
+                ],
+                [
+                  1.2
+                ],
+                [
+                  1.3
+                ],
+                [
+                  1.4
+                ]
+              ],
+              "description": "对指定敌方单体造成等同于姬子#1[i]%攻击力的火属性伤害。",
+              "simple_description": "对敌方单体造成少量火属性伤害。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "selected_enemy",
+                  "param": 0,
+                  "element": "fire",
+                  "scaling_stat": "attack"
+                }
+              ],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "100301",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 20,
+              "energy_cost": 0,
+              "sp_cost": 0,
+              "sp_gain": 1,
+              "energy_gain_source": {
+                "type": "external_reference",
+                "url": "https://wiki.hoyolab.com/pc/hsr/entry/1246?lang=en-us",
+                "note": "通用能量恢复：普攻20 / 战技30 / 终结技5；四名里程碑角色均按此通用值录入；能量恢复效率等账号面板另计。战技/普攻/终结技回能可被充能效率修正。"
+              },
+              "core_effects": []
+            },
+            "100302": {
+              "skill_id": "100302",
+              "name": "熔核爆裂",
+              "type": "skill",
+              "type_text": "战技",
+              "effect": "Blast",
+              "effect_text": "扩散",
+              "max_level": 15,
+              "params": [
+                [
+                  1,
+                  0.4
+                ],
+                [
+                  1.1,
+                  0.44
+                ],
+                [
+                  1.2,
+                  0.48
+                ],
+                [
+                  1.3,
+                  0.52
+                ],
+                [
+                  1.4,
+                  0.56
+                ],
+                [
+                  1.5,
+                  0.6
+                ],
+                [
+                  1.625,
+                  0.65
+                ],
+                [
+                  1.75,
+                  0.7
+                ],
+                [
+                  1.875,
+                  0.75
+                ],
+                [
+                  2,
+                  0.8
+                ],
+                [
+                  2.1,
+                  0.84
+                ],
+                [
+                  2.2,
+                  0.88
+                ],
+                [
+                  2.3,
+                  0.92
+                ],
+                [
+                  2.4,
+                  0.96
+                ],
+                [
+                  2.5,
+                  1
+                ]
+              ],
+              "description": "对指定敌方单体造成等同于姬子#1[i]%攻击力的火属性伤害，同时对其相邻目标造成等同于姬子#2[i]%攻击力的火属性伤害。",
+              "simple_description": "对敌方单体造成火属性伤害，对相邻目标造成少量火属性伤害。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "selected_enemy",
+                  "param": 0,
+                  "element": "fire",
+                  "scaling_stat": "attack",
+                  "target_status_bonus": {
+                    "status_id": "debuff:burn",
+                    "bonus": 0.2
+                  }
+                },
+                {
+                  "op": "damage",
+                  "target": "adjacent_enemies",
+                  "param": 1,
+                  "element": "fire",
+                  "scaling_stat": "attack",
+                  "target_status_bonus": {
+                    "status_id": "debuff:burn",
+                    "bonus": 0.2
+                  }
+                }
+              ],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "100302",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 30,
+              "energy_cost": 0,
+              "sp_cost": 1,
+              "sp_gain": 0,
+              "energy_gain_source": {
+                "type": "external_reference",
+                "url": "https://wiki.hoyolab.com/pc/hsr/entry/1246?lang=en-us",
+                "note": "通用能量恢复：普攻20 / 战技30 / 终结技5；四名里程碑角色均按此通用值录入；能量恢复效率等账号面板另计。战技/普攻/终结技回能可被充能效率修正。"
+              },
+              "core_effects": []
+            },
+            "100303": {
+              "skill_id": "100303",
+              "name": "天坠之火",
+              "type": "ultimate",
+              "type_text": "终结技",
+              "effect": "AoEAttack",
+              "effect_text": "群攻",
+              "max_level": 15,
+              "params": [
+                [
+                  1.38,
+                  5
+                ],
+                [
+                  1.472,
+                  5
+                ],
+                [
+                  1.564,
+                  5
+                ],
+                [
+                  1.656,
+                  5
+                ],
+                [
+                  1.748,
+                  5
+                ],
+                [
+                  1.84,
+                  5
+                ],
+                [
+                  1.955,
+                  5
+                ],
+                [
+                  2.07,
+                  5
+                ],
+                [
+                  2.185,
+                  5
+                ],
+                [
+                  2.3,
+                  5
+                ],
+                [
+                  2.392,
+                  5
+                ],
+                [
+                  2.484,
+                  5
+                ],
+                [
+                  2.576,
+                  5
+                ],
+                [
+                  2.668,
+                  5
+                ],
+                [
+                  2.76,
+                  5
+                ]
+              ],
+              "description": "对敌方全体造成等同于姬子#1[i]%攻击力的火属性伤害，每消灭1个敌方目标额外恢复姬子#2[i]点能量。",
+              "simple_description": "对敌方全体造成火属性伤害，消灭敌人时恢复能量。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "all_enemies",
+                  "param": 0,
+                  "element": "fire",
+                  "scaling_stat": "attack",
+                  "energy_on_kill_param": 1
+                }
+              ],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "100303",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 5,
+              "energy_cost": 120,
+              "sp_cost": 0,
+              "sp_gain": 0,
+              "energy_gain_source": {
+                "type": "external_reference",
+                "url": "https://wiki.hoyolab.com/pc/hsr/entry/1246?lang=en-us",
+                "note": "通用能量恢复：普攻20 / 战技30 / 终结技5；四名里程碑角色均按此通用值录入；能量恢复效率等账号面板另计。战技/普攻/终结技回能可被充能效率修正。"
+              },
+              "energy_cost_source": {
+                "dataset": "StarRailRes",
+                "file": "characters.json",
+                "record_id": "1003",
+                "sha256": "f81e6f0257c08adbe43b84cb4a59b9c9756de652b938453bae2dce8ca2b70e3c",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/characters.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20",
+                "field": "max_sp"
+              },
+              "core_effects": []
+            },
+            "100304": {
+              "skill_id": "100304",
+              "name": "乘胜追击",
+              "type": "talent",
+              "type_text": "天赋",
+              "effect": "AoEAttack",
+              "effect_text": "群攻",
+              "max_level": 15,
+              "params": [
+                [
+                  0.7,
+                  3
+                ],
+                [
+                  0.77,
+                  3
+                ],
+                [
+                  0.84,
+                  3
+                ],
+                [
+                  0.91,
+                  3
+                ],
+                [
+                  0.98,
+                  3
+                ],
+                [
+                  1.05,
+                  3
+                ],
+                [
+                  1.1375,
+                  3
+                ],
+                [
+                  1.225,
+                  3
+                ],
+                [
+                  1.3125,
+                  3
+                ],
+                [
+                  1.4,
+                  3
+                ],
+                [
+                  1.47,
+                  3
+                ],
+                [
+                  1.54,
+                  3
+                ],
+                [
+                  1.61,
+                  3
+                ],
+                [
+                  1.68,
+                  3
+                ],
+                [
+                  1.75,
+                  3
+                ]
+              ],
+              "description": "当有敌方目标的弱点被击破时，姬子获得充能，上限#2[i]点。\n当我方目标施放攻击后，若姬子的充能达到上限则立即发动1次追加攻击，对敌方全体目标造成等同于姬子#1[i]%攻击力的火属性伤害，并消耗全部充能。\n战斗开始时获得1点充能。",
+              "simple_description": "战斗开始及敌人弱点被击破时，获得充能。\n我方目标攻击后，若充能达到上限则发动追加攻击，对敌方全体造成火属性伤害，消耗全部充能。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "all_enemies",
+                  "param": 0,
+                  "element": "fire",
+                  "scaling_stat": "attack",
+                  "tags": [
+                    "follow_up"
+                  ]
+                }
+              ],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "100304",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 0,
+              "energy_cost": 0,
+              "sp_cost": 0,
+              "sp_gain": 0,
+              "core_effects": []
+            },
+            "100306": {
+              "skill_id": "100306",
+              "name": "攻击",
+              "type": "technique",
+              "type_text": "",
+              "effect": "MazeAttack",
+              "effect_text": "",
+              "max_level": 1,
+              "params": [],
+              "description": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+              "simple_description": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "100306",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 0,
+              "energy_cost": 0,
+              "sp_cost": 0,
+              "sp_gain": 0,
+              "core_effects": []
+            },
+            "100307": {
+              "skill_id": "100307",
+              "name": "不完全燃烧",
+              "type": "technique",
+              "type_text": "秘技",
+              "effect": "Impair",
+              "effect_text": "妨害",
+              "max_level": 1,
+              "params": [
+                [
+                  1,
+                  0.1,
+                  2,
+                  15
+                ]
+              ],
+              "description": "使用秘技后，制造1片持续#4[i]秒的特殊领域。与处于特殊领域内的敌人进入战斗后，有#1[i]%的基础概率使敌方目标受到的火属性伤害提高#2[i]%，持续#3[i]回合。我方制造的领域效果最多存在1个。",
+              "simple_description": "制造特殊领域。与领域内敌人进入战斗后，大概率使敌方目标受到的火属性伤害提高。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "100307",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 0,
+              "energy_cost": 0,
+              "sp_cost": 0,
+              "sp_gain": 0,
+              "core_effects": []
+            }
+          },
+          "traces": [
+            {
+              "trace_id": "1003001",
+              "name": "",
+              "description": "",
+              "max_level": 6,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003001",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1003002",
+              "name": "",
+              "description": "",
+              "max_level": 10,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003002",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1003003",
+              "name": "",
+              "description": "",
+              "max_level": 10,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003003",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1003004",
+              "name": "",
+              "description": "",
+              "max_level": 10,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003004",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1003007",
+              "name": "",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003007",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1003101",
+              "name": "星火",
+              "description": "施放攻击后，有#1[i]%的基础概率使敌方目标陷入灼烧状态，持续#2[i]回合。\n灼烧状态下，敌方目标每回合开始时受到等同于姬子#3[i]%攻击力的火属性持续伤害。",
+              "max_level": 1,
+              "params": [
+                [
+                  0.5,
+                  2,
+                  0.3
+                ]
+              ],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003101",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1003102",
+              "name": "灼热",
+              "description": "战技对灼烧状态下的敌方目标造成的伤害提高#1[i]%。",
+              "max_level": 1,
+              "params": [
+                [
+                  0.2
+                ]
+              ],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003102",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1003103",
+              "name": "道标",
+              "description": "若当前生命值百分比大于等于#1[i]%，则暴击率提高#2[i]%。",
+              "max_level": 1,
+              "params": [
+                [
+                  0.8,
+                  0.15
+                ]
+              ],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003103",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1003201",
+              "name": "伤害强化•火",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003201",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1003202",
+              "name": "攻击强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003202",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1003203",
+              "name": "伤害强化•火",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003203",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1003204",
+              "name": "效果抵抗强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003204",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1003205",
+              "name": "伤害强化•火",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003205",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1003206",
+              "name": "攻击强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003206",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1003207",
+              "name": "伤害强化•火",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003207",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1003208",
+              "name": "效果抵抗强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003208",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1003209",
+              "name": "攻击强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003209",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1003210",
+              "name": "伤害强化•火",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1003210",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            }
+          ],
+          "eidolons": [
+            {
+              "rank": 1,
+              "eidolon_id": "100301",
+              "name": "童年",
+              "description": "【乘胜追击】触发后，姬子的速度提高20%，持续2回合。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "100301",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 2,
+              "eidolon_id": "100302",
+              "name": "邂逅",
+              "description": "对当前生命值百分比小于等于50%的敌方目标造成的伤害提高15%。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "100302",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 3,
+              "eidolon_id": "100303",
+              "name": "自我",
+              "description": "战技等级+2，最多不超过15级；普攻等级+1，最多不超过10级。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "100303",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 4,
+              "eidolon_id": "100304",
+              "name": "投入",
+              "description": "施放战技对敌方目标造成弱点击破时，姬子额外获得1点充能。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "100304",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 5,
+              "eidolon_id": "100305",
+              "name": "梦想",
+              "description": "终结技等级+2，最多不超过15级；天赋等级+2，最多不超过15级。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "100305",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 6,
+              "eidolon_id": "100306",
+              "name": "开拓！",
+              "description": "终结技额外造成2次伤害，对随机敌方单体各造成等同于原伤害40%的火属性伤害。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "100306",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            }
+          ]
+        }
+      },
+      "has_enhanced_variant": false,
+      "source": {
+        "dataset": "StarRailRes",
+        "file": "characters.json",
+        "record_id": "1003",
+        "sha256": "f81e6f0257c08adbe43b84cb4a59b9c9756de652b938453bae2dce8ca2b70e3c",
+        "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/characters.json",
+        "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+        "retrieved_at": "2026-12-20"
+      },
+      "release": {
+        "version": null
+      },
+      "base_stats": {
+        "hp": null,
+        "attack": null,
+        "defense": null,
+        "speed": null,
+        "taunt": null
+      },
+      "ascensions": [],
+      "summons": [],
+      "memosprite": null,
+      "special_resources": [],
+      "phase_transitions": [],
+      "special_damage_systems": [],
+      "status_definitions": [],
+      "sources": [
+        {
+          "dataset": "StarRailRes",
+          "file": "character_skills.json",
+          "record_id": "1003*",
+          "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+          "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+          "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+          "retrieved_at": "2026-12-20"
+        },
+        {
+          "dataset": "StarRailRes",
+          "file": "character_skill_trees.json",
+          "record_id": "1003*",
+          "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+          "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+          "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+          "retrieved_at": "2026-12-20"
+        },
+        {
+          "dataset": "StarRailRes",
+          "file": "character_ranks.json",
+          "record_id": "1003*",
+          "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+          "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+          "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+          "retrieved_at": "2026-12-20"
+        }
+      ],
+      "initial_resources": {
+        "himeko_charge": 1
+      },
+      "passives": [
+        {
+          "passive_id": "100304:follow_up",
+          "name": "乘胜追击",
+          "trigger": "after_attack_any",
+          "condition": {
+            "type": "resource_at_least",
+            "resource_id": "himeko_charge",
+            "value": 3
+          },
+          "eidolon_min": 0,
+          "consume_resources": {
+            "himeko_charge": 3
+          },
+          "effects": [
+            {
+              "op": "follow_up",
+              "skill_type": "talent"
+            }
+          ]
+        },
+        {
+          "passive_id": "1003103:daobiao",
+          "name": "道标",
+          "trigger": "turn_start_self",
+          "condition": {
+            "type": "hp_pct_gte",
+            "value": 0.8
+          },
+          "effects": [
+            {
+              "op": "apply_status",
+              "target": "self",
+              "status_id": "stat:crit_rate",
+              "magnitude": 0.15,
+              "duration": 1,
+              "duration_unit": "turn"
+            }
+          ]
+        }
+      ]
+    },
+    "1202": {
+      "id": "1202",
+      "kind": "character",
+      "name": "停云",
+      "rarity": 4,
+      "path": "harmony",
+      "element": "lightning",
+      "max_energy": 130,
+      "skill_variants": {
+        "base": {
+          "skills": {
+            "120201": {
+              "skill_id": "120201",
+              "name": "逐客令",
+              "type": "basic",
+              "type_text": "普攻",
+              "effect": "SingleAttack",
+              "effect_text": "单攻",
+              "max_level": 10,
+              "params": [
+                [
+                  0.5
+                ],
+                [
+                  0.6
+                ],
+                [
+                  0.7
+                ],
+                [
+                  0.8
+                ],
+                [
+                  0.9
+                ],
+                [
+                  1
+                ],
+                [
+                  1.1
+                ],
+                [
+                  1.2
+                ],
+                [
+                  1.3
+                ],
+                [
+                  1.4
+                ]
+              ],
+              "description": "对指定敌方单体造成等同于停云#1[i]%攻击力的雷属性伤害。",
+              "simple_description": "对敌方单体造成少量雷属性伤害。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "selected_enemy",
+                  "param": 0,
+                  "element": "lightning",
+                  "scaling_stat": "attack",
+                  "damage_bonus": 0.4
+                }
+              ],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "120201",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 20,
+              "energy_cost": 0,
+              "sp_cost": 0,
+              "sp_gain": 1,
+              "energy_gain_source": {
+                "type": "external_reference",
+                "url": "https://wiki.hoyolab.com/pc/hsr/entry/1246?lang=en-us",
+                "note": "通用能量恢复：普攻20 / 战技30 / 终结技5；四名里程碑角色均按此通用值录入；能量恢复效率等账号面板另计。战技/普攻/终结技回能可被充能效率修正。"
+              },
+              "core_effects": []
+            },
+            "120202": {
+              "skill_id": "120202",
+              "name": "祥音和韵",
+              "type": "skill",
+              "type_text": "战技",
+              "effect": "Support",
+              "effect_text": "辅助",
+              "max_level": 15,
+              "params": [
+                [
+                  0.2,
+                  0.25,
+                  3,
+                  0.15
+                ],
+                [
+                  0.22,
+                  0.275,
+                  3,
+                  0.16
+                ],
+                [
+                  0.24,
+                  0.3,
+                  3,
+                  0.17
+                ],
+                [
+                  0.26,
+                  0.325,
+                  3,
+                  0.18
+                ],
+                [
+                  0.28,
+                  0.35,
+                  3,
+                  0.19
+                ],
+                [
+                  0.3,
+                  0.375,
+                  3,
+                  0.2
+                ],
+                [
+                  0.325,
+                  0.4062,
+                  3,
+                  0.2125
+                ],
+                [
+                  0.35,
+                  0.4375,
+                  3,
+                  0.225
+                ],
+                [
+                  0.375,
+                  0.4688,
+                  3,
+                  0.2375
+                ],
+                [
+                  0.4,
+                  0.5,
+                  3,
+                  0.25
+                ],
+                [
+                  0.42,
+                  0.525,
+                  3,
+                  0.26
+                ],
+                [
+                  0.44,
+                  0.55,
+                  3,
+                  0.27
+                ],
+                [
+                  0.46,
+                  0.575,
+                  3,
+                  0.28
+                ],
+                [
+                  0.48,
+                  0.6,
+                  3,
+                  0.29
+                ],
+                [
+                  0.5,
+                  0.625,
+                  3,
+                  0.3
+                ]
+              ],
+              "description": "为指定我方单体提供【赐福】，使其攻击力提高#2[i]%，最高不超过停云当前攻击力的#4[i]%。\n获得【赐福】的目标施放攻击后，会额外造成1次等同于其自身#1[i]%攻击力的雷属性附加伤害。\n【赐福】持续#3[i]回合且仅对停云战技最新的施放目标生效。",
+              "simple_description": "使我方单体攻击力提高，并获得【赐福】。【赐福】状态下攻击时额外造成少量雷属性附加伤害。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [
+                {
+                  "op": "apply_status",
+                  "target": "selected_ally",
+                  "status_id": "stat:attack_pct",
+                  "magnitude_param": 1,
+                  "duration_param": 2,
+                  "duration_unit": "turn",
+                  "cap_percent_of_caster_attack_param": 3
+                },
+                {
+                  "op": "apply_status",
+                  "target": "selected_ally",
+                  "status_id": "char:1202:blessing",
+                  "magnitude_param": 0,
+                  "duration_param": 2,
+                  "duration_unit": "turn",
+                  "source_unit": "self",
+                  "exclusive_status": true
+                }
+              ],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "120202",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 30,
+              "energy_cost": 0,
+              "sp_cost": 1,
+              "sp_gain": 0,
+              "energy_gain_source": {
+                "type": "external_reference",
+                "url": "https://wiki.hoyolab.com/pc/hsr/entry/1246?lang=en-us",
+                "note": "通用能量恢复：普攻20 / 战技30 / 终结技5；四名里程碑角色均按此通用值录入；能量恢复效率等账号面板另计。战技/普攻/终结技回能可被充能效率修正。"
+              },
+              "core_effects": []
+            },
+            "120203": {
+              "skill_id": "120203",
+              "name": "庆云光覆仪祷",
+              "type": "ultimate",
+              "type_text": "终结技",
+              "effect": "Support",
+              "effect_text": "辅助",
+              "max_level": 15,
+              "params": [
+                [
+                  50,
+                  2,
+                  0.2
+                ],
+                [
+                  50,
+                  2,
+                  0.23
+                ],
+                [
+                  50,
+                  2,
+                  0.26
+                ],
+                [
+                  50,
+                  2,
+                  0.29
+                ],
+                [
+                  50,
+                  2,
+                  0.32
+                ],
+                [
+                  50,
+                  2,
+                  0.35
+                ],
+                [
+                  50,
+                  2,
+                  0.3875
+                ],
+                [
+                  50,
+                  2,
+                  0.425
+                ],
+                [
+                  50,
+                  2,
+                  0.4625
+                ],
+                [
+                  50,
+                  2,
+                  0.5
+                ],
+                [
+                  50,
+                  2,
+                  0.53
+                ],
+                [
+                  50,
+                  2,
+                  0.56
+                ],
+                [
+                  50,
+                  2,
+                  0.59
+                ],
+                [
+                  50,
+                  2,
+                  0.62
+                ],
+                [
+                  50,
+                  2,
+                  0.65
+                ]
+              ],
+              "description": "为指定我方单体恢复#1[i]点能量，同时使目标造成的伤害提高#3[i]%，持续#2[i]回合。",
+              "simple_description": "为我方单体恢复能量，并使其造成的伤害提高。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [
+                {
+                  "op": "energy_restore",
+                  "target": "selected_ally",
+                  "amount_param": 0
+                },
+                {
+                  "op": "energy_restore",
+                  "target": "selected_ally",
+                  "amount": 10,
+                  "eidolon_min": 6
+                },
+                {
+                  "op": "apply_status",
+                  "target": "selected_ally",
+                  "status_id": "stat:damage_bonus",
+                  "magnitude_param": 2,
+                  "duration_param": 1,
+                  "duration_unit": "turn"
+                }
+              ],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "120203",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 5,
+              "energy_cost": 130,
+              "sp_cost": 0,
+              "sp_gain": 0,
+              "energy_gain_source": {
+                "type": "external_reference",
+                "url": "https://wiki.hoyolab.com/pc/hsr/entry/1246?lang=en-us",
+                "note": "通用能量恢复：普攻20 / 战技30 / 终结技5；四名里程碑角色均按此通用值录入；能量恢复效率等账号面板另计。战技/普攻/终结技回能可被充能效率修正。"
+              },
+              "energy_cost_source": {
+                "dataset": "StarRailRes",
+                "file": "characters.json",
+                "record_id": "1202",
+                "sha256": "f81e6f0257c08adbe43b84cb4a59b9c9756de652b938453bae2dce8ca2b70e3c",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/characters.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20",
+                "field": "max_sp"
+              },
+              "core_effects": []
+            },
+            "120204": {
+              "skill_id": "120204",
+              "name": "紫电扶摇",
+              "type": "talent",
+              "type_text": "天赋",
+              "effect": "Enhance",
+              "effect_text": "强化",
+              "max_level": 15,
+              "params": [
+                [
+                  0.3
+                ],
+                [
+                  0.33
+                ],
+                [
+                  0.36
+                ],
+                [
+                  0.39
+                ],
+                [
+                  0.42
+                ],
+                [
+                  0.45
+                ],
+                [
+                  0.4875
+                ],
+                [
+                  0.525
+                ],
+                [
+                  0.5625
+                ],
+                [
+                  0.6
+                ],
+                [
+                  0.63
+                ],
+                [
+                  0.66
+                ],
+                [
+                  0.69
+                ],
+                [
+                  0.72
+                ],
+                [
+                  0.75
+                ]
+              ],
+              "description": "敌方目标受到停云攻击后，获得【赐福】的目标立即对其造成等同于自身#1[i]%攻击力的雷属性附加伤害。",
+              "simple_description": "敌人受到停云攻击后，获得【赐福】的目标立即对其造成少量雷属性附加伤害。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "120204",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 0,
+              "energy_cost": 0,
+              "sp_cost": 0,
+              "sp_gain": 0,
+              "core_effects": []
+            },
+            "120206": {
+              "skill_id": "120206",
+              "name": "攻击",
+              "type": "technique",
+              "type_text": "",
+              "effect": "MazeAttack",
+              "effect_text": "",
+              "max_level": 1,
+              "params": [],
+              "description": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+              "simple_description": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "120206",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 0,
+              "energy_cost": 0,
+              "sp_cost": 0,
+              "sp_gain": 0,
+              "core_effects": []
+            },
+            "120207": {
+              "skill_id": "120207",
+              "name": "惠风和畅",
+              "type": "technique",
+              "type_text": "秘技",
+              "effect": "Support",
+              "effect_text": "辅助",
+              "max_level": 1,
+              "params": [
+                [
+                  50
+                ]
+              ],
+              "description": "使用秘技后立即为自身恢复#1[i]点能量。",
+              "simple_description": "使用秘技后立即为自身恢复能量。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "120207",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 0,
+              "energy_cost": 0,
+              "sp_cost": 0,
+              "sp_gain": 0,
+              "core_effects": []
+            }
+          },
+          "traces": [
+            {
+              "trace_id": "1202001",
+              "name": "",
+              "description": "",
+              "max_level": 6,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202001",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1202002",
+              "name": "",
+              "description": "",
+              "max_level": 10,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202002",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1202003",
+              "name": "",
+              "description": "",
+              "max_level": 10,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202003",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1202004",
+              "name": "",
+              "description": "",
+              "max_level": 10,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202004",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1202007",
+              "name": "",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202007",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1202101",
+              "name": "驻晴",
+              "description": "施放战技时，停云自身速度提高#1[i]%，持续1回合。",
+              "max_level": 1,
+              "params": [
+                [
+                  0.2
+                ]
+              ],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202101",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1202102",
+              "name": "止厄",
+              "description": "普攻造成的伤害提高#1[i]%。",
+              "max_level": 1,
+              "params": [
+                [
+                  0.4
+                ]
+              ],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202102",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1202103",
+              "name": "亨通",
+              "description": "停云的回合开始时，自身立即恢复#1[i]点能量。",
+              "max_level": 1,
+              "params": [
+                [
+                  5
+                ]
+              ],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202103",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1202201",
+              "name": "攻击强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202201",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1202202",
+              "name": "防御强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202202",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1202203",
+              "name": "攻击强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202203",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1202204",
+              "name": "伤害强化•雷",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202204",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1202205",
+              "name": "攻击强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202205",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1202206",
+              "name": "防御强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202206",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1202207",
+              "name": "攻击强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202207",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1202208",
+              "name": "伤害强化•雷",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202208",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1202209",
+              "name": "防御强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202209",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1202210",
+              "name": "攻击强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1202210",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            }
+          ],
+          "eidolons": [
+            {
+              "rank": 1,
+              "eidolon_id": "120201",
+              "name": "春风得意，时运驰骋",
+              "description": "得到【赐福】的我方单体施放终结技后速度提高20%，持续1回合。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "120201",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 2,
+              "eidolon_id": "120202",
+              "name": "君子惠渥，晏笑承之",
+              "description": "得到【赐福】的我方单体在消灭敌方目标时恢复5点能量，该效果每回合只能触发1次。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "120202",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 3,
+              "eidolon_id": "120203",
+              "name": "青丘遗泽",
+              "description": "终结技等级+2，最多不超过15级；普攻等级+1，最多不超过10级。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "120203",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 4,
+              "eidolon_id": "120204",
+              "name": "鸣火机变，度时察势",
+              "description": "【赐福】附加的伤害倍率提高20%。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "120204",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 5,
+              "eidolon_id": "120205",
+              "name": "绥绥狐魅",
+              "description": "战技等级+2，最多不超过15级；天赋等级+2，最多不超过15级。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "120205",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 6,
+              "eidolon_id": "120206",
+              "name": "和气生财，泽盈四方",
+              "description": "终结技为我方目标恢复的能量提高10点。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "120206",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            }
+          ]
+        }
+      },
+      "has_enhanced_variant": false,
+      "source": {
+        "dataset": "StarRailRes",
+        "file": "characters.json",
+        "record_id": "1202",
+        "sha256": "f81e6f0257c08adbe43b84cb4a59b9c9756de652b938453bae2dce8ca2b70e3c",
+        "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/characters.json",
+        "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+        "retrieved_at": "2026-12-20"
+      },
+      "release": {
+        "version": null
+      },
+      "base_stats": {
+        "hp": null,
+        "attack": null,
+        "defense": null,
+        "speed": null,
+        "taunt": null
+      },
+      "ascensions": [],
+      "summons": [],
+      "memosprite": null,
+      "special_resources": [],
+      "phase_transitions": [],
+      "special_damage_systems": [],
+      "status_definitions": [],
+      "sources": [
+        {
+          "dataset": "StarRailRes",
+          "file": "character_skills.json",
+          "record_id": "1202*",
+          "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+          "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+          "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+          "retrieved_at": "2026-12-20"
+        },
+        {
+          "dataset": "StarRailRes",
+          "file": "character_skill_trees.json",
+          "record_id": "1202*",
+          "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+          "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+          "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+          "retrieved_at": "2026-12-20"
+        },
+        {
+          "dataset": "StarRailRes",
+          "file": "character_ranks.json",
+          "record_id": "1202*",
+          "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+          "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+          "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+          "retrieved_at": "2026-12-20"
+        }
+      ],
+      "passives": [
+        {
+          "passive_id": "120204:blessing_echo",
+          "name": "紫电扶摇",
+          "trigger": "after_attack_self",
+          "eidolon_min": 0,
+          "effects": [
+            {
+              "op": "additional_damage",
+              "source": "blessed_ally",
+              "ratio_skill_type": "talent",
+              "ratio_param": 0,
+              "status_id": "char:1202:blessing",
+              "element": "lightning",
+              "scaling_stat": "attack",
+              "eidolon_factor": [
+                {
+                  "eidolon_min": 4,
+                  "factor": 1.2
+                }
+              ],
+              "reason": "talent 120204"
+            }
+          ]
+        },
+        {
+          "passive_id": "120202:blessing_extra",
+          "name": "赐福附加伤害",
+          "trigger": "after_attack_any",
+          "eidolon_min": 0,
+          "condition": {
+            "type": "has_status",
+            "status_id": "char:1202:blessing",
+            "on": "attacker"
+          },
+          "effects": [
+            {
+              "op": "additional_damage",
+              "source": "attacker",
+              "ratio_from_status": "char:1202:blessing",
+              "status_id": "char:1202:blessing",
+              "element": "lightning",
+              "scaling_stat": "attack",
+              "eidolon_factor": [
+                {
+                  "eidolon_min": 4,
+                  "factor": 1.2
+                }
+              ],
+              "reason": "skill 120202 blessing"
+            }
+          ]
+        },
+        {
+          "passive_id": "1202101:zhuqing",
+          "name": "驻晴",
+          "trigger": "after_skill_self",
+          "effects": [
+            {
+              "op": "apply_status",
+              "target": "self",
+              "status_id": "stat:speed_pct",
+              "magnitude": 0.2,
+              "duration": 1,
+              "duration_unit": "turn"
+            }
+          ]
+        },
+        {
+          "passive_id": "1202103:hengtong",
+          "name": "亨通",
+          "trigger": "turn_start_self",
+          "effects": [
+            {
+              "op": "energy_restore",
+              "target": "self",
+              "amount": 5
+            }
+          ]
+        },
+        {
+          "passive_id": "120201:e1",
+          "name": "春风得意，时运驰骋",
+          "trigger": "after_ultimate_any",
+          "eidolon_min": 1,
+          "condition": {
+            "type": "has_status",
+            "status_id": "char:1202:blessing",
+            "on": "attacker"
+          },
+          "effects": [
+            {
+              "op": "apply_status",
+              "target": "selected_ally",
+              "status_id": "stat:speed_pct",
+              "magnitude": 0.2,
+              "duration": 1,
+              "duration_unit": "turn"
+            }
+          ]
+        },
+        {
+          "passive_id": "120202:e2",
+          "name": "君子惠渥，晏笑承之",
+          "trigger": "on_kill",
+          "eidolon_min": 1,
+          "max_triggers_per_turn": 1,
+          "condition": {
+            "type": "has_status",
+            "status_id": "char:1202:blessing",
+            "on": "attacker"
+          },
+          "effects": [
+            {
+              "op": "energy_restore",
+              "target": "selected_ally",
+              "amount": 5
+            }
+          ]
+        }
+      ],
+      "initial_resources": {}
+    },
+    "1101": {
+      "id": "1101",
+      "kind": "character",
+      "name": "布洛妮娅",
+      "rarity": 5,
+      "path": "harmony",
+      "element": "wind",
+      "max_energy": 120,
+      "skill_variants": {
+        "base": {
+          "skills": {
+            "110101": {
+              "skill_id": "110101",
+              "name": "驭风的子弹",
+              "type": "basic",
+              "type_text": "普攻",
+              "effect": "SingleAttack",
+              "effect_text": "单攻",
+              "max_level": 10,
+              "params": [
+                [
+                  0.5
+                ],
+                [
+                  0.6
+                ],
+                [
+                  0.7
+                ],
+                [
+                  0.8
+                ],
+                [
+                  0.9
+                ],
+                [
+                  1
+                ],
+                [
+                  1.1
+                ],
+                [
+                  1.2
+                ],
+                [
+                  1.3
+                ],
+                [
+                  1.4
+                ]
+              ],
+              "description": "对指定敌方单体造成等同于布洛妮娅#1[i]%攻击力的风属性伤害。",
+              "simple_description": "对敌方单体造成少量风属性伤害。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "selected_enemy",
+                  "param": 0,
+                  "element": "wind",
+                  "scaling_stat": "attack",
+                  "crit_rate_override": 1.0
+                }
+              ],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "110101",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 20,
+              "energy_cost": 0,
+              "sp_cost": 0,
+              "sp_gain": 1,
+              "energy_gain_source": {
+                "type": "external_reference",
+                "url": "https://wiki.hoyolab.com/pc/hsr/entry/1246?lang=en-us",
+                "note": "通用能量恢复：普攻20 / 战技30 / 终结技5；四名里程碑角色均按此通用值录入；能量恢复效率等账号面板另计。战技/普攻/终结技回能可被充能效率修正。"
+              },
+              "core_effects": [
+                {
+                  "op": "action_advance",
+                  "target": "self",
+                  "percent": 0.3,
+                  "source": "talent 110104: 施放普攻后，布洛妮娅下一次行动提前30%"
+                }
+              ],
+              "core_effects_source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "110101",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20",
+                "note": "core_effects 为对同一记录的显式结构化；原始 desc/params 仍保留"
+              }
+            },
+            "110102": {
+              "skill_id": "110102",
+              "name": "作战再部署",
+              "type": "skill",
+              "type_text": "战技",
+              "effect": "Support",
+              "effect_text": "辅助",
+              "max_level": 15,
+              "params": [
+                [
+                  0.33,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  0.363,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  0.396,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  0.429,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  0.462,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  0.495,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  0.5363,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  0.5775,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  0.6188,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  0.66,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  0.693,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  0.726,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  0.759,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  0.792,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  0.825,
+                  0,
+                  1,
+                  1
+                ]
+              ],
+              "description": "解除指定我方单体的1个负面效果，并使该目标立即行动，造成的伤害提高#1[i]%，持续#3[i]回合。\n当对自身施放该技能时，无法触发立即行动效果。",
+              "simple_description": "解除我方单体1个负面效果，使其造成的伤害提高，并立刻行动。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [
+                {
+                  "op": "apply_status",
+                  "target": "selected_ally",
+                  "status_id": "stat:damage_bonus",
+                  "magnitude_param": 0,
+                  "duration_param": 2,
+                  "duration_unit": "turn"
+                }
+              ],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "110102",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 30,
+              "energy_cost": 0,
+              "sp_cost": 1,
+              "sp_gain": 0,
+              "energy_gain_source": {
+                "type": "external_reference",
+                "url": "https://wiki.hoyolab.com/pc/hsr/entry/1246?lang=en-us",
+                "note": "通用能量恢复：普攻20 / 战技30 / 终结技5；四名里程碑角色均按此通用值录入；能量恢复效率等账号面板另计。战技/普攻/终结技回能可被充能效率修正。"
+              },
+              "core_effects": [
+                {
+                  "op": "action_advance",
+                  "target": "selected_ally",
+                  "percent": 1.0,
+                  "source": "skill 110102: 使指定我方单体立即行动（行动提前100%）"
+                }
+              ],
+              "core_effects_source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "110102",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20",
+                "note": "core_effects 为对同一记录的显式结构化；原始 desc/params 仍保留"
+              }
+            },
+            "110103": {
+              "skill_id": "110103",
+              "name": "贝洛伯格进行曲",
+              "type": "ultimate",
+              "type_text": "终结技",
+              "effect": "Support",
+              "effect_text": "辅助",
+              "max_level": 15,
+              "params": [
+                [
+                  0.33,
+                  0.12,
+                  0.12,
+                  2
+                ],
+                [
+                  0.352,
+                  0.124,
+                  0.128,
+                  2
+                ],
+                [
+                  0.374,
+                  0.128,
+                  0.136,
+                  2
+                ],
+                [
+                  0.396,
+                  0.132,
+                  0.144,
+                  2
+                ],
+                [
+                  0.418,
+                  0.136,
+                  0.152,
+                  2
+                ],
+                [
+                  0.44,
+                  0.14,
+                  0.16,
+                  2
+                ],
+                [
+                  0.4675,
+                  0.145,
+                  0.17,
+                  2
+                ],
+                [
+                  0.495,
+                  0.15,
+                  0.18,
+                  2
+                ],
+                [
+                  0.5225,
+                  0.155,
+                  0.19,
+                  2
+                ],
+                [
+                  0.55,
+                  0.16,
+                  0.2,
+                  2
+                ],
+                [
+                  0.572,
+                  0.164,
+                  0.208,
+                  2
+                ],
+                [
+                  0.594,
+                  0.168,
+                  0.216,
+                  2
+                ],
+                [
+                  0.616,
+                  0.172,
+                  0.224,
+                  2
+                ],
+                [
+                  0.638,
+                  0.176,
+                  0.232,
+                  2
+                ],
+                [
+                  0.66,
+                  0.18,
+                  0.24,
+                  2
+                ]
+              ],
+              "description": "使我方全体攻击力提高#1[i]%，同时提高等同于布洛妮娅#2[f1]%暴击伤害+#3[f1]%的暴击伤害，持续#4[i]回合。",
+              "simple_description": "使我方全体攻击力提高，暴击伤害提高。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [
+                {
+                  "op": "apply_status",
+                  "target": "all_allies",
+                  "status_id": "stat:attack_pct",
+                  "magnitude_param": 0,
+                  "duration_param": 3,
+                  "duration_unit": "turn"
+                },
+                {
+                  "op": "apply_status",
+                  "target": "all_allies",
+                  "status_id": "stat:crit_damage",
+                  "magnitude_from_caster_stat": "crit_damage",
+                  "stat_scale_param": 1,
+                  "stat_flat_param": 2,
+                  "duration_param": 3,
+                  "duration_unit": "turn"
+                }
+              ],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "110103",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 5,
+              "energy_cost": 120,
+              "sp_cost": 0,
+              "sp_gain": 0,
+              "energy_gain_source": {
+                "type": "external_reference",
+                "url": "https://wiki.hoyolab.com/pc/hsr/entry/1246?lang=en-us",
+                "note": "通用能量恢复：普攻20 / 战技30 / 终结技5；四名里程碑角色均按此通用值录入；能量恢复效率等账号面板另计。战技/普攻/终结技回能可被充能效率修正。"
+              },
+              "energy_cost_source": {
+                "dataset": "StarRailRes",
+                "file": "characters.json",
+                "record_id": "1101",
+                "sha256": "f81e6f0257c08adbe43b84cb4a59b9c9756de652b938453bae2dce8ca2b70e3c",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/characters.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20",
+                "field": "max_sp"
+              },
+              "core_effects": []
+            },
+            "110104": {
+              "skill_id": "110104",
+              "name": "先人一步",
+              "type": "talent",
+              "type_text": "天赋",
+              "effect": "Enhance",
+              "effect_text": "强化",
+              "max_level": 15,
+              "params": [
+                [
+                  0.15
+                ],
+                [
+                  0.165
+                ],
+                [
+                  0.18
+                ],
+                [
+                  0.195
+                ],
+                [
+                  0.21
+                ],
+                [
+                  0.225
+                ],
+                [
+                  0.2437
+                ],
+                [
+                  0.2625
+                ],
+                [
+                  0.2812
+                ],
+                [
+                  0.3
+                ],
+                [
+                  0.315
+                ],
+                [
+                  0.33
+                ],
+                [
+                  0.345
+                ],
+                [
+                  0.36
+                ],
+                [
+                  0.375
+                ]
+              ],
+              "description": "施放普攻后，布洛妮娅的下一次行动提前#1[i]%。",
+              "simple_description": "施放普攻后，自身下一次行动提前。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "110104",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 0,
+              "energy_cost": 0,
+              "sp_cost": 0,
+              "sp_gain": 0,
+              "core_effects": []
+            },
+            "110106": {
+              "skill_id": "110106",
+              "name": "攻击",
+              "type": "technique",
+              "type_text": "",
+              "effect": "MazeAttack",
+              "effect_text": "",
+              "max_level": 1,
+              "params": [],
+              "description": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+              "simple_description": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "110106",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 0,
+              "energy_cost": 0,
+              "sp_cost": 0,
+              "sp_gain": 0,
+              "core_effects": []
+            },
+            "110107": {
+              "skill_id": "110107",
+              "name": "在旗帜下",
+              "type": "technique",
+              "type_text": "秘技",
+              "effect": "Support",
+              "effect_text": "辅助",
+              "max_level": 1,
+              "params": [
+                [
+                  0.15,
+                  2
+                ]
+              ],
+              "description": "使用秘技后，下一次战斗开始时使我方全体攻击力提高#1[i]%，持续#2[i]回合。",
+              "simple_description": "使用秘技，下一次战斗开始时我方全体攻击力提高。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "110107",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 0,
+              "energy_cost": 0,
+              "sp_cost": 0,
+              "sp_gain": 0,
+              "core_effects": []
+            }
+          },
+          "traces": [
+            {
+              "trace_id": "1101001",
+              "name": "",
+              "description": "",
+              "max_level": 6,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101001",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1101002",
+              "name": "",
+              "description": "",
+              "max_level": 10,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101002",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1101003",
+              "name": "",
+              "description": "",
+              "max_level": 10,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101003",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1101004",
+              "name": "",
+              "description": "",
+              "max_level": 10,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101004",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1101007",
+              "name": "",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101007",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1101101",
+              "name": "号令",
+              "description": "普攻的暴击率提高至100%。",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101101",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1101102",
+              "name": "阵地",
+              "description": "战斗开始时，我方全体的防御力提高#2[i]%，持续#1[i]回合。",
+              "max_level": 1,
+              "params": [
+                [
+                  2,
+                  0.2
+                ]
+              ],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101102",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1101103",
+              "name": "军势",
+              "description": "布洛妮娅在场时，我方全体造成的伤害提高#1[i]%。",
+              "max_level": 1,
+              "params": [
+                [
+                  0.1
+                ]
+              ],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101103",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1101201",
+              "name": "伤害强化•风",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101201",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1101202",
+              "name": "暴击伤害强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101202",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1101203",
+              "name": "伤害强化•风",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101203",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1101204",
+              "name": "效果抵抗强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101204",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1101205",
+              "name": "伤害强化•风",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101205",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1101206",
+              "name": "暴击伤害强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101206",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1101207",
+              "name": "伤害强化•风",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101207",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1101208",
+              "name": "效果抵抗强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101208",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1101209",
+              "name": "暴击伤害强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101209",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1101210",
+              "name": "伤害强化•风",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1101210",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            }
+          ],
+          "eidolons": [
+            {
+              "rank": 1,
+              "eidolon_id": "110101",
+              "name": "养精蓄锐",
+              "description": "施放战技时，有50%固定概率恢复1个战技点，该效果有1回合的触发冷却。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "110101",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 2,
+              "eidolon_id": "110102",
+              "name": "快速行军",
+              "description": "施放战技时，被指定的我方目标在行动后速度提高30%，持续1回合。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "110102",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 3,
+              "eidolon_id": "110103",
+              "name": "鼓炮齐鸣",
+              "description": "终结技等级+2，最多不超过15级；天赋等级+2，最多不超过15级。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "110103",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 4,
+              "eidolon_id": "110104",
+              "name": "攻其不备",
+              "description": "我方其他角色对弱点为风属性的敌方目标施放普攻后，布洛妮娅立即进行1次追加攻击，对该目标造成等同于普攻伤害80%的风属性伤害，该效果每回合可触发1次。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "110104",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 5,
+              "eidolon_id": "110105",
+              "name": "所向克捷",
+              "description": "战技等级+2，最多不超过15级；普攻等级+1，最多不超过10级。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "110105",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 6,
+              "eidolon_id": "110106",
+              "name": "气贯长虹",
+              "description": "战技对指定我方目标造成的伤害提高效果的持续时间增加1回合。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "110106",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            }
+          ]
+        }
+      },
+      "has_enhanced_variant": false,
+      "source": {
+        "dataset": "StarRailRes",
+        "file": "characters.json",
+        "record_id": "1101",
+        "sha256": "f81e6f0257c08adbe43b84cb4a59b9c9756de652b938453bae2dce8ca2b70e3c",
+        "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/characters.json",
+        "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+        "retrieved_at": "2026-12-20"
+      },
+      "release": {
+        "version": null
+      },
+      "base_stats": {
+        "hp": null,
+        "attack": null,
+        "defense": null,
+        "speed": null,
+        "taunt": null
+      },
+      "ascensions": [],
+      "summons": [],
+      "memosprite": null,
+      "special_resources": [],
+      "phase_transitions": [],
+      "special_damage_systems": [],
+      "status_definitions": [],
+      "sources": [
+        {
+          "dataset": "StarRailRes",
+          "file": "character_skills.json",
+          "record_id": "1101*",
+          "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+          "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+          "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+          "retrieved_at": "2026-12-20"
+        },
+        {
+          "dataset": "StarRailRes",
+          "file": "character_skill_trees.json",
+          "record_id": "1101*",
+          "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+          "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+          "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+          "retrieved_at": "2026-12-20"
+        },
+        {
+          "dataset": "StarRailRes",
+          "file": "character_ranks.json",
+          "record_id": "1101*",
+          "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+          "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+          "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+          "retrieved_at": "2026-12-20"
+        }
+      ],
+      "passives": [
+        {
+          "passive_id": "1101103:junshi",
+          "name": "军势",
+          "trigger": "battle_start",
+          "effects": [
+            {
+              "op": "apply_status",
+              "target": "all_allies",
+              "status_id": "stat:damage_bonus",
+              "magnitude": 0.1,
+              "duration": 1,
+              "duration_unit": "permanent"
+            }
+          ]
+        },
+        {
+          "passive_id": "110101:e1",
+          "name": "养精蓄锐",
+          "trigger": "after_skill_self",
+          "eidolon_min": 1,
+          "cooldown_id": "bronya_e1",
+          "cooldown_turns": 1,
+          "effects": [
+            {
+              "op": "proc",
+              "chance": 0.5,
+              "effects": [
+                {
+                  "op": "sp_restore",
+                  "amount": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "initial_resources": {}
+    },
+    "1105": {
+      "id": "1105",
+      "kind": "character",
+      "name": "娜塔莎",
+      "rarity": 4,
+      "path": "abundance",
+      "element": "physical",
+      "max_energy": 90,
+      "skill_variants": {
+        "base": {
+          "skills": {
+            "110501": {
+              "skill_id": "110501",
+              "name": "仁慈的背面",
+              "type": "basic",
+              "type_text": "普攻",
+              "effect": "SingleAttack",
+              "effect_text": "单攻",
+              "max_level": 10,
+              "params": [
+                [
+                  0.5
+                ],
+                [
+                  0.6
+                ],
+                [
+                  0.7
+                ],
+                [
+                  0.8
+                ],
+                [
+                  0.9
+                ],
+                [
+                  1
+                ],
+                [
+                  1.1
+                ],
+                [
+                  1.2
+                ],
+                [
+                  1.3
+                ],
+                [
+                  1.4
+                ]
+              ],
+              "description": "对指定敌方单体造成等同于娜塔莎#1[i]%攻击力的物理属性伤害。",
+              "simple_description": "对敌方单体造成少量物理属性伤害。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "selected_enemy",
+                  "param": 0,
+                  "element": "physical",
+                  "scaling_stat": "attack"
+                }
+              ],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "110501",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 20,
+              "energy_cost": 0,
+              "sp_cost": 0,
+              "sp_gain": 1,
+              "energy_gain_source": {
+                "type": "external_reference",
+                "url": "https://wiki.hoyolab.com/pc/hsr/entry/1246?lang=en-us",
+                "note": "通用能量恢复：普攻20 / 战技30 / 终结技5；四名里程碑角色均按此通用值录入；能量恢复效率等账号面板另计。战技/普攻/终结技回能可被充能效率修正。"
+              },
+              "core_effects": []
+            },
+            "110502": {
+              "skill_id": "110502",
+              "name": "爱，救护与抉择",
+              "type": "skill",
+              "type_text": "战技",
+              "effect": "Restore",
+              "effect_text": "回复",
+              "max_level": 15,
+              "params": [
+                [
+                  0.07,
+                  0.048,
+                  2,
+                  70,
+                  48
+                ],
+                [
+                  0.0744,
+                  0.051,
+                  2,
+                  112,
+                  76.8
+                ],
+                [
+                  0.0788,
+                  0.054,
+                  2,
+                  143.5,
+                  98.4
+                ],
+                [
+                  0.0831,
+                  0.057,
+                  2,
+                  175,
+                  120
+                ],
+                [
+                  0.0875,
+                  0.06,
+                  2,
+                  196,
+                  134.4
+                ],
+                [
+                  0.091,
+                  0.0624,
+                  2,
+                  217,
+                  148.8
+                ],
+                [
+                  0.0945,
+                  0.0648,
+                  2,
+                  232.75,
+                  159.6
+                ],
+                [
+                  0.098,
+                  0.0672,
+                  2,
+                  248.5,
+                  170.4
+                ],
+                [
+                  0.1015,
+                  0.0696,
+                  2,
+                  264.25,
+                  181.2
+                ],
+                [
+                  0.105,
+                  0.072,
+                  2,
+                  280,
+                  192
+                ],
+                [
+                  0.1085,
+                  0.0744,
+                  2,
+                  295.75,
+                  202.8
+                ],
+                [
+                  0.112,
+                  0.0768,
+                  2,
+                  311.5,
+                  213.6
+                ],
+                [
+                  0.1155,
+                  0.0792,
+                  2,
+                  327.25,
+                  224.4
+                ],
+                [
+                  0.119,
+                  0.0816,
+                  2,
+                  343,
+                  235.2
+                ],
+                [
+                  0.1225,
+                  0.084,
+                  2,
+                  358.75,
+                  246
+                ]
+              ],
+              "description": "立即为指定我方单体回复等同于娜塔莎#1[f1]%生命上限+#4[i]的生命值，同时目标每回合开始时为其回复等同于娜塔莎#2[f1]%生命上限+#5[i]的生命值，持续#3[i]回合。",
+              "simple_description": "为我方单体回复生命值，并使目标持续回复生命值。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [
+                {
+                  "op": "heal",
+                  "target": "selected_ally",
+                  "hp_param": 0,
+                  "flat_param": 3
+                }
+              ],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "110502",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 30,
+              "energy_cost": 0,
+              "sp_cost": 1,
+              "sp_gain": 0,
+              "energy_gain_source": {
+                "type": "external_reference",
+                "url": "https://wiki.hoyolab.com/pc/hsr/entry/1246?lang=en-us",
+                "note": "通用能量恢复：普攻20 / 战技30 / 终结技5；四名里程碑角色均按此通用值录入；能量恢复效率等账号面板另计。战技/普攻/终结技回能可被充能效率修正。"
+              },
+              "core_effects": []
+            },
+            "110503": {
+              "skill_id": "110503",
+              "name": "新生之礼",
+              "type": "ultimate",
+              "type_text": "终结技",
+              "effect": "Restore",
+              "effect_text": "回复",
+              "max_level": 15,
+              "params": [
+                [
+                  0.092,
+                  92
+                ],
+                [
+                  0.0978,
+                  147.2
+                ],
+                [
+                  0.1035,
+                  188.6
+                ],
+                [
+                  0.1092,
+                  230
+                ],
+                [
+                  0.115,
+                  257.6
+                ],
+                [
+                  0.1196,
+                  285.2
+                ],
+                [
+                  0.1242,
+                  305.9
+                ],
+                [
+                  0.1288,
+                  326.6
+                ],
+                [
+                  0.1334,
+                  347.3
+                ],
+                [
+                  0.138,
+                  368
+                ],
+                [
+                  0.1426,
+                  388.7
+                ],
+                [
+                  0.1472,
+                  409.4
+                ],
+                [
+                  0.1518,
+                  430.1
+                ],
+                [
+                  0.1564,
+                  450.8
+                ],
+                [
+                  0.161,
+                  471.5
+                ]
+              ],
+              "description": "立即为我方全体回复等同于娜塔莎#1[f1]%生命上限+#2[i]的生命值。",
+              "simple_description": "为我方全体回复生命值。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [
+                {
+                  "op": "heal",
+                  "target": "all_allies",
+                  "hp_param": 0,
+                  "flat_param": 1
+                }
+              ],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "110503",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 5,
+              "energy_cost": 90,
+              "sp_cost": 0,
+              "sp_gain": 0,
+              "energy_gain_source": {
+                "type": "external_reference",
+                "url": "https://wiki.hoyolab.com/pc/hsr/entry/1246?lang=en-us",
+                "note": "通用能量恢复：普攻20 / 战技30 / 终结技5；四名里程碑角色均按此通用值录入；能量恢复效率等账号面板另计。战技/普攻/终结技回能可被充能效率修正。"
+              },
+              "energy_cost_source": {
+                "dataset": "StarRailRes",
+                "file": "characters.json",
+                "record_id": "1105",
+                "sha256": "f81e6f0257c08adbe43b84cb4a59b9c9756de652b938453bae2dce8ca2b70e3c",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/characters.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20",
+                "field": "max_sp"
+              },
+              "core_effects": []
+            },
+            "110504": {
+              "skill_id": "110504",
+              "name": "生机焕发",
+              "type": "talent",
+              "type_text": "天赋",
+              "effect": "Enhance",
+              "effect_text": "强化",
+              "max_level": 15,
+              "params": [
+                [
+                  0.3,
+                  0.25
+                ],
+                [
+                  0.3,
+                  0.275
+                ],
+                [
+                  0.3,
+                  0.3
+                ],
+                [
+                  0.3,
+                  0.325
+                ],
+                [
+                  0.3,
+                  0.35
+                ],
+                [
+                  0.3,
+                  0.375
+                ],
+                [
+                  0.3,
+                  0.4062
+                ],
+                [
+                  0.3,
+                  0.4375
+                ],
+                [
+                  0.3,
+                  0.4688
+                ],
+                [
+                  0.3,
+                  0.5
+                ],
+                [
+                  0.3,
+                  0.525
+                ],
+                [
+                  0.3,
+                  0.55
+                ],
+                [
+                  0.3,
+                  0.575
+                ],
+                [
+                  0.3,
+                  0.6
+                ],
+                [
+                  0.3,
+                  0.625
+                ]
+              ],
+              "description": "为当前生命值百分比小于等于#1[i]%的我方目标提供治疗时，娜塔莎的治疗量提高#2[i]%，该效果对持续治疗效果也会生效。",
+              "simple_description": "为当前生命值百分比较低的我方目标提供治疗时，治疗量提高。该效果对持续治疗效果也会生效。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "110504",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 0,
+              "energy_cost": 0,
+              "sp_cost": 0,
+              "sp_gain": 0,
+              "core_effects": []
+            },
+            "110506": {
+              "skill_id": "110506",
+              "name": "攻击",
+              "type": "technique",
+              "type_text": "",
+              "effect": "MazeAttack",
+              "effect_text": "",
+              "max_level": 1,
+              "params": [],
+              "description": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+              "simple_description": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "110506",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 0,
+              "energy_cost": 0,
+              "sp_cost": 0,
+              "sp_gain": 0,
+              "core_effects": []
+            },
+            "110507": {
+              "skill_id": "110507",
+              "name": "催眠研习",
+              "type": "technique",
+              "type_text": "秘技",
+              "effect": "MazeAttack",
+              "effect_text": "",
+              "max_level": 1,
+              "params": [
+                [
+                  1,
+                  0.3,
+                  1,
+                  0.8
+                ]
+              ],
+              "description": "立即攻击敌人，进入战斗后对敌方随机单体造成等同于娜塔莎#4[i]%攻击力的物理属性伤害，并有#1[i]%的基础概率使敌方每个单体目标陷入虚弱状态。\n虚弱状态下的敌方目标对我方造成的伤害降低#2[i]%，持续#3[i]回合。",
+              "simple_description": "攻击敌人，进战后对敌方随机单体造成少量物理属性伤害，大概率使敌方每个单体目标陷入虚弱状态。",
+              "toughness_reduction": null,
+              "cooldown": null,
+              "target_mode": null,
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skills.json",
+                "record_id": "110507",
+                "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              },
+              "energy_gain": 0,
+              "energy_cost": 0,
+              "sp_cost": 0,
+              "sp_gain": 0,
+              "core_effects": []
+            }
+          },
+          "traces": [
+            {
+              "trace_id": "1105001",
+              "name": "",
+              "description": "",
+              "max_level": 6,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105001",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1105002",
+              "name": "",
+              "description": "",
+              "max_level": 10,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105002",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1105003",
+              "name": "",
+              "description": "",
+              "max_level": 10,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105003",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1105004",
+              "name": "",
+              "description": "",
+              "max_level": 10,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105004",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1105007",
+              "name": "",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105007",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1105101",
+              "name": "舒缓",
+              "description": "施放战技时，解除指定我方单体的#1[i]个负面效果。",
+              "max_level": 1,
+              "params": [
+                [
+                  1
+                ]
+              ],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105101",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1105102",
+              "name": "医者",
+              "description": "娜塔莎提供的治疗量提高#1[i]%。",
+              "max_level": 1,
+              "params": [
+                [
+                  0.1
+                ]
+              ],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105102",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1105103",
+              "name": "调理",
+              "description": "施放战技产生的持续回复效果延长#1[i]回合。",
+              "max_level": 1,
+              "params": [
+                [
+                  1
+                ]
+              ],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105103",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1105201",
+              "name": "生命强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105201",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1105202",
+              "name": "效果抵抗强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105202",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1105203",
+              "name": "生命强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105203",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1105204",
+              "name": "防御强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105204",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1105205",
+              "name": "生命强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105205",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1105206",
+              "name": "效果抵抗强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105206",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1105207",
+              "name": "生命强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105207",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1105208",
+              "name": "防御强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105208",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1105209",
+              "name": "效果抵抗强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105209",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "trace_id": "1105210",
+              "name": "生命强化",
+              "description": "",
+              "max_level": 1,
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_skill_trees.json",
+                "record_id": "1105210",
+                "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            }
+          ],
+          "eidolons": [
+            {
+              "rank": 1,
+              "eidolon_id": "110501",
+              "name": "遍识药理",
+              "description": "受到攻击后，若当前生命值百分比小于等于30%，对自身施放1次治疗，回复等同于自身15%生命上限+400的生命值。该效果单场战斗中只能触发1次。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "110501",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 2,
+              "eidolon_id": "110502",
+              "name": "临床研学",
+              "description": "施放终结技时，对当前生命值百分比小于等于30%的我方目标附加1回合的持续治疗效果，目标回合开始时为其回复等同于娜塔莎6%生命上限+160的生命值。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "110502",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 3,
+              "eidolon_id": "110503",
+              "name": "对症下药",
+              "description": "战技等级+2，最多不超过15级；普攻等级+1，最多不超过10级。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "110503",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 4,
+              "eidolon_id": "110504",
+              "name": "妙手回春",
+              "description": "受到攻击后，额外恢复5点能量。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "110504",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 5,
+              "eidolon_id": "110505",
+              "name": "医治未病",
+              "description": "终结技等级+2，最多不超过15级；天赋等级+2，最多不超过15级。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "110505",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            },
+            {
+              "rank": 6,
+              "eidolon_id": "110506",
+              "name": "医者仁心",
+              "description": "施放普攻时，额外造成等同于娜塔莎生命上限40%的物理属性伤害。",
+              "params": [],
+              "effects": [],
+              "source": {
+                "dataset": "StarRailRes",
+                "file": "character_ranks.json",
+                "record_id": "110506",
+                "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+                "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+                "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+                "retrieved_at": "2026-12-20"
+              }
+            }
+          ]
+        }
+      },
+      "has_enhanced_variant": false,
+      "source": {
+        "dataset": "StarRailRes",
+        "file": "characters.json",
+        "record_id": "1105",
+        "sha256": "f81e6f0257c08adbe43b84cb4a59b9c9756de652b938453bae2dce8ca2b70e3c",
+        "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/characters.json",
+        "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+        "retrieved_at": "2026-12-20"
+      },
+      "release": {
+        "version": null
+      },
+      "base_stats": {
+        "hp": null,
+        "attack": null,
+        "defense": null,
+        "speed": null,
+        "taunt": null
+      },
+      "ascensions": [],
+      "summons": [],
+      "memosprite": null,
+      "special_resources": [],
+      "phase_transitions": [],
+      "special_damage_systems": [],
+      "status_definitions": [],
+      "sources": [
+        {
+          "dataset": "StarRailRes",
+          "file": "character_skills.json",
+          "record_id": "1105*",
+          "sha256": "7ae6bf73a9be60e3f38e247d8e39ddf2e22f35b65c4b25321624c639612bbf5f",
+          "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skills.json",
+          "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+          "retrieved_at": "2026-12-20"
+        },
+        {
+          "dataset": "StarRailRes",
+          "file": "character_skill_trees.json",
+          "record_id": "1105*",
+          "sha256": "0cb9ada8b37e426e36de6c116f4e5ccc33e15152c9b9cdcbe103fbfeb8dad656",
+          "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_skill_trees.json",
+          "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+          "retrieved_at": "2026-12-20"
+        },
+        {
+          "dataset": "StarRailRes",
+          "file": "character_ranks.json",
+          "record_id": "1105*",
+          "sha256": "aa3bf89397d44e70ffba40201d1cfaa2d4b08b7d29d3de0069dad63e9cdc4ff8",
+          "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/character_ranks.json",
+          "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+          "retrieved_at": "2026-12-20"
+        }
+      ],
+      "passives": [],
+      "initial_resources": {}
+    }
+  }
+}

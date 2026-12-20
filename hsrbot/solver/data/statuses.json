@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "data_version": "2026.12.20-stage0",
+  "record_kind": "status",
+  "game_version": "StarRailRes master 03907e798b46f9eb109a1f882055cdf49ce3d374 (2026-11-11T16:07:35Z)",
+  "license_notice": "Derived from Mar-7th/StarRailRes (AGPL-3.0); game names and numeric data belong to their respective rights holders. See docs/SOLVER_SCHEMA.md.",
+  "sources": {
+    "starrailres": {
+      "repository": "https://github.com/Mar-7th/StarRailRes",
+      "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+      "commit_date": "2026-11-11T16:07:35Z",
+      "retrieved_at": "2026-12-20",
+      "license": "AGPL-3.0",
+      "url_template": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/{file}"
+    },
+    "energy_generic": {
+      "type": "external_reference",
+      "url": "https://wiki.hoyolab.com/pc/hsr/entry/1246?lang=en-us",
+      "note": "通用能量恢复：普攻20 / 战技30 / 终结技5；四名里程碑角色均按此通用值录入；能量恢复效率等账号面板另计。战技/普攻/终结技回能可被充能效率修正。"
+    }
+  },
+  "records": {}
+}

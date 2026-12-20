@@ -1,0 +1,12 @@
+rapidocr-onnxruntime==1.4.4
+numpy>=1.26,<3
+Pillow>=10
+customtkinter==6.0.0
+darkdetect==0.8.0
+qrcode==8.3.1
+pystray==0.19.5
+six>=1.16
+
+# v4 GPU UI (vendored PySide6 Essentials + Qt Quick/QML)
+PySide6-Essentials==6.12.1
+shiboken6==6.12.1

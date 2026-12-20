@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0.0",
+  "data_version": "2026.12.20-stage0",
+  "record_kind": "relic_set",
+  "game_version": "StarRailRes master 03907e798b46f9eb109a1f882055cdf49ce3d374 (2026-11-11T16:07:35Z)",
+  "license_notice": "Derived from Mar-7th/StarRailRes (AGPL-3.0); game names and numeric data belong to their respective rights holders. See docs/SOLVER_SCHEMA.md.",
+  "sources": {
+    "starrailres": {
+      "repository": "https://github.com/Mar-7th/StarRailRes",
+      "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+      "commit_date": "2026-11-11T16:07:35Z",
+      "retrieved_at": "2026-12-20",
+      "license": "AGPL-3.0",
+      "url_template": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/{file}"
+    },
+    "energy_generic": {
+      "type": "external_reference",
+      "url": "https://wiki.hoyolab.com/pc/hsr/entry/1246?lang=en-us",
+      "note": "通用能量恢复：普攻20 / 战技30 / 终结技5；四名里程碑角色均按此通用值录入；能量恢复效率等账号面板另计。战技/普攻/终结技回能可被充能效率修正。"
+    }
+  },
+  "records": {
+    "115": {
+      "id": "115",
+      "kind": "relic_set",
+      "name": "毁烬焚骨的大公",
+      "effects": [
+        {
+          "pieces": 2,
+          "description": "追加攻击造成的伤害提高20%。",
+          "properties": [],
+          "effects": []
+        },
+        {
+          "pieces": 4,
+          "description": "装备者施放追加攻击时，根据追加攻击造成伤害的次数，每次造成伤害时使装备者的攻击力提高6%，最多叠加8次，持续3回合。该效果在装备者下一次施放追加攻击时移除。",
+          "properties": [],
+          "effects": []
+        }
+      ],
+      "source": {
+        "dataset": "StarRailRes",
+        "file": "relic_sets.json",
+        "record_id": "115",
+        "sha256": "12395431fcea8ebd89015e70e6d76be69c04bbafbe7bd3bde715a78738688013",
+        "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/relic_sets.json",
+        "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+        "retrieved_at": "2026-12-20"
+      },
+      "tag_damage_bonus": {
+        "pieces": 2,
+        "values": {
+          "follow_up": 0.2
+        }
+      },
+      "passives": [
+        {
+          "passive_id": "115:4pc:stacks",
+          "name": "毁烬焚骨的大公4件",
+          "trigger": "after_follow_up_self",
+          "pieces": 4,
+          "effects": [
+            {
+              "op": "remove_status",
+              "target": "self",
+              "status_id": "stat:attack_pct",
+              "source_id": "relic:115"
+            },
+            {
+              "op": "apply_status",
+              "target": "self",
+              "source_id": "relic:115",
+              "status_id": "stat:attack_pct",
+              "magnitude": 0.06,
+              "duration": 3,
+              "duration_unit": "turn",
+              "stacks": 1,
+              "max_stacks": 8,
+              "stacks_from_followup_hits": true
+            }
+          ]
+        }
+      ]
+    },
+    "306": {
+      "id": "306",
+      "kind": "relic_set",
+      "name": "停转的萨尔索图",
+      "effects": [
+        {
+          "pieces": 2,
+          "description": "使装备者的暴击率提高8%。当装备者当前暴击率大于等于50%时，终结技和追加攻击造成的伤害提高15%。",
+          "properties": [
+            {
+              "type": "CriticalChanceBase",
+              "value": 0.08
+            }
+          ],
+          "effects": []
+        }
+      ],
+      "source": {
+        "dataset": "StarRailRes",
+        "file": "relic_sets.json",
+        "record_id": "306",
+        "sha256": "12395431fcea8ebd89015e70e6d76be69c04bbafbe7bd3bde715a78738688013",
+        "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/relic_sets.json",
+        "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+        "retrieved_at": "2026-12-20"
+      }
+    }
+  }
+}

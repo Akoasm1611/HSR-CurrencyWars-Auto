@@ -1,0 +1,360 @@
+{
+  "schema_version": "1.0.0",
+  "data_version": "2026.12.20-stage0",
+  "record_kind": "light_cone",
+  "game_version": "StarRailRes master 03907e798b46f9eb109a1f882055cdf49ce3d374 (2026-11-11T16:07:35Z)",
+  "license_notice": "Derived from Mar-7th/StarRailRes (AGPL-3.0); game names and numeric data belong to their respective rights holders. See docs/SOLVER_SCHEMA.md.",
+  "sources": {
+    "starrailres": {
+      "repository": "https://github.com/Mar-7th/StarRailRes",
+      "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+      "commit_date": "2026-11-11T16:07:35Z",
+      "retrieved_at": "2026-12-20",
+      "license": "AGPL-3.0",
+      "url_template": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/{file}"
+    },
+    "energy_generic": {
+      "type": "external_reference",
+      "url": "https://wiki.hoyolab.com/pc/hsr/entry/1246?lang=en-us",
+      "note": "通用能量恢复：普攻20 / 战技30 / 终结技5；四名里程碑角色均按此通用值录入；能量恢复效率等账号面板另计。战技/普攻/终结技回能可被充能效率修正。"
+    }
+  },
+  "records": {
+    "23000": {
+      "id": "23000",
+      "kind": "light_cone",
+      "name": "银河铁道之夜",
+      "rarity": 5,
+      "path": "erudition",
+      "skill_name": "流星群",
+      "description": "场上每有1个敌方目标，使装备者的攻击力提高#2[f1]%，该效果最多叠加5层。当有敌方目标的弱点被击破时，装备者造成的伤害提高#1[i]%，持续1回合。",
+      "params": [
+        [
+          0.3,
+          0.09
+        ],
+        [
+          0.35,
+          0.105
+        ],
+        [
+          0.4,
+          0.12
+        ],
+        [
+          0.45,
+          0.135
+        ],
+        [
+          0.5,
+          0.15
+        ]
+      ],
+      "properties_by_superimposition": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "effects": [],
+      "source": {
+        "dataset": "StarRailRes",
+        "file": "light_cone_ranks.json",
+        "record_id": "23000",
+        "sha256": "640e2c749a308b0bfb57fb0591f24d5d8fbf6b49250ed882d6a2e4d2dd7c1e28",
+        "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/light_cone_ranks.json",
+        "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+        "retrieved_at": "2026-12-20"
+      },
+      "meta_source": {
+        "dataset": "StarRailRes",
+        "file": "light_cones.json",
+        "record_id": "23000",
+        "sha256": "c7f49e659cb32a77e7f3a0366a9da1735c24bf653e19147ed5e98bdb8e499e8f",
+        "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/light_cones.json",
+        "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+        "retrieved_at": "2026-12-20"
+      },
+      "passives": [
+        {
+          "trigger": "battle_start",
+          "source_kind": "light_cone",
+          "effects": [
+            {
+              "op": "apply_status",
+              "target": "self",
+              "status_id": "stat:attack_per_enemy",
+              "magnitude": 0.3,
+              "duration": 1,
+              "duration_unit": "permanent"
+            }
+          ],
+          "modeling": "partial: enemy-count attack only; break damage P2 unmodeled"
+        }
+      ],
+      "P2_unmodeled": [
+        "weakness_break_damage_bonus"
+      ]
+    },
+    "21018": {
+      "id": "21018",
+      "kind": "light_cone",
+      "name": "舞！舞！舞！",
+      "rarity": 4,
+      "path": "harmony",
+      "skill_name": "停不下来啦！",
+      "description": "当装备者施放终结技后，我方全体行动提前#1[i]%。",
+      "params": [
+        [
+          0.16
+        ],
+        [
+          0.18
+        ],
+        [
+          0.2
+        ],
+        [
+          0.22
+        ],
+        [
+          0.24
+        ]
+      ],
+      "properties_by_superimposition": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "effects": [],
+      "source": {
+        "dataset": "StarRailRes",
+        "file": "light_cone_ranks.json",
+        "record_id": "21018",
+        "sha256": "640e2c749a308b0bfb57fb0591f24d5d8fbf6b49250ed882d6a2e4d2dd7c1e28",
+        "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/light_cone_ranks.json",
+        "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+        "retrieved_at": "2026-12-20"
+      },
+      "meta_source": {
+        "dataset": "StarRailRes",
+        "file": "light_cones.json",
+        "record_id": "21018",
+        "sha256": "c7f49e659cb32a77e7f3a0366a9da1735c24bf653e19147ed5e98bdb8e499e8f",
+        "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/light_cones.json",
+        "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+        "retrieved_at": "2026-12-20"
+      },
+      "passives": [
+        {
+          "trigger": "ultimate",
+          "source_kind": "light_cone",
+          "effects": [
+            {
+              "op": "action_advance",
+              "target": "all_allies",
+              "percent_param": 0
+            }
+          ]
+        }
+      ]
+    },
+    "23003": {
+      "id": "23003",
+      "kind": "light_cone",
+      "name": "但战斗还未结束",
+      "rarity": 5,
+      "path": "harmony",
+      "skill_name": "继承人",
+      "description": "使装备者的能量恢复效率提高#1[i]%，并在对我方目标施放终结技时恢复1个战技点。该效果每施放2次终结技可触发1次。当装备者施放战技后，使下一个行动的我方其他目标造成的伤害提高#2[i]%，持续#3[i]回合。",
+      "params": [
+        [
+          0.1,
+          0.3,
+          1
+        ],
+        [
+          0.12,
+          0.35,
+          1
+        ],
+        [
+          0.14,
+          0.4,
+          1
+        ],
+        [
+          0.16,
+          0.45,
+          1
+        ],
+        [
+          0.18,
+          0.5,
+          1
+        ]
+      ],
+      "properties_by_superimposition": [
+        [
+          {
+            "type": "SPRatioBase",
+            "value": 0.1
+          }
+        ],
+        [
+          {
+            "type": "SPRatioBase",
+            "value": 0.12
+          }
+        ],
+        [
+          {
+            "type": "SPRatioBase",
+            "value": 0.14
+          }
+        ],
+        [
+          {
+            "type": "SPRatioBase",
+            "value": 0.16
+          }
+        ],
+        [
+          {
+            "type": "SPRatioBase",
+            "value": 0.18
+          }
+        ]
+      ],
+      "effects": [],
+      "source": {
+        "dataset": "StarRailRes",
+        "file": "light_cone_ranks.json",
+        "record_id": "23003",
+        "sha256": "640e2c749a308b0bfb57fb0591f24d5d8fbf6b49250ed882d6a2e4d2dd7c1e28",
+        "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/light_cone_ranks.json",
+        "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+        "retrieved_at": "2026-12-20"
+      },
+      "meta_source": {
+        "dataset": "StarRailRes",
+        "file": "light_cones.json",
+        "record_id": "23003",
+        "sha256": "c7f49e659cb32a77e7f3a0366a9da1735c24bf653e19147ed5e98bdb8e499e8f",
+        "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/light_cones.json",
+        "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+        "retrieved_at": "2026-12-20"
+      },
+      "passives": [
+        {
+          "trigger": "after_skill_self",
+          "source_kind": "light_cone",
+          "effects": [
+            {
+              "op": "set_next_ally_bonus",
+              "bonus": 0.3,
+              "duration": 1
+            }
+          ]
+        },
+        {
+          "trigger": "ultimate",
+          "source_kind": "light_cone",
+          "effects": [
+            {
+              "op": "every_n_ult_sp",
+              "n": 2,
+              "sp_gain": 1
+            }
+          ]
+        }
+      ]
+    },
+    "21000": {
+      "id": "21000",
+      "kind": "light_cone",
+      "name": "一场术后对话",
+      "rarity": 4,
+      "path": "abundance",
+      "skill_name": "互相治愈",
+      "description": "使装备者的能量恢复效率提高#1[i]%，并在施放终结技时治疗量提高#2[i]%。",
+      "params": [
+        [
+          0.08,
+          0.12
+        ],
+        [
+          0.1,
+          0.15
+        ],
+        [
+          0.12,
+          0.18
+        ],
+        [
+          0.14,
+          0.21
+        ],
+        [
+          0.16,
+          0.24
+        ]
+      ],
+      "properties_by_superimposition": [
+        [
+          {
+            "type": "SPRatioBase",
+            "value": 0.08
+          }
+        ],
+        [
+          {
+            "type": "SPRatioBase",
+            "value": 0.1
+          }
+        ],
+        [
+          {
+            "type": "SPRatioBase",
+            "value": 0.12
+          }
+        ],
+        [
+          {
+            "type": "SPRatioBase",
+            "value": 0.14
+          }
+        ],
+        [
+          {
+            "type": "SPRatioBase",
+            "value": 0.16
+          }
+        ]
+      ],
+      "effects": [],
+      "source": {
+        "dataset": "StarRailRes",
+        "file": "light_cone_ranks.json",
+        "record_id": "21000",
+        "sha256": "640e2c749a308b0bfb57fb0591f24d5d8fbf6b49250ed882d6a2e4d2dd7c1e28",
+        "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/light_cone_ranks.json",
+        "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+        "retrieved_at": "2026-12-20"
+      },
+      "meta_source": {
+        "dataset": "StarRailRes",
+        "file": "light_cones.json",
+        "record_id": "21000",
+        "sha256": "c7f49e659cb32a77e7f3a0366a9da1735c24bf653e19147ed5e98bdb8e499e8f",
+        "url": "https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/light_cones.json",
+        "commit": "03907e798b46f9eb109a1f882055cdf49ce3d374",
+        "retrieved_at": "2026-12-20"
+      },
+      "passives": []
+    }
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "slice_id": "classic_four_exact_slice_v1",
+  "data_version": "2026.12.20-stage0",
+  "status": "exact_slice_candidate",
+  "characters": [
+    {
+      "name": "姬子",
+      "id": "1003",
+      "level": 80,
+      "eidolon": 0,
+      "light_cone_id": null,
+      "light_cone_superimposition": 0,
+      "relic_set_counts": {
+        "115": 2
+      },
+      "disabled_traces": [
+        "1003101"
+      ],
+      "initial_skill_points": 3,
+      "initial_energy": 0,
+      "stats": [
+        {
+          "name": "生命值",
+          "display": "3000"
+        },
+        {
+          "name": "攻击力",
+          "display": "2000"
+        },
+        {
+          "name": "速度",
+          "display": "120.0"
+        },
+        {
+          "name": "暴击率",
+          "display": "50.0%"
+        },
+        {
+          "name": "暴击伤害",
+          "display": "100.0%"
+        },
+        {
+          "name": "能量恢复效率",
+          "display": "100.0%"
+        }
+      ],
+      "skill_levels": {
+        "普攻": 10,
+        "战技": 10,
+        "终结技": 10,
+        "天赋": 10
+      }
+    },
+    {
+      "name": "停云",
+      "id": "1202",
+      "level": 80,
+      "eidolon": 2,
+      "light_cone_id": "21018",
+      "light_cone_superimposition": 4,
+      "relic_set_counts": {},
+      "disabled_traces": [],
+      "initial_skill_points": 3,
+      "initial_energy": 0,
+      "stats": [
+        {
+          "name": "生命值",
+          "display": "3000"
+        },
+        {
+          "name": "攻击力",
+          "display": "2000"
+        },
+        {
+          "name": "速度",
+          "display": "130.0"
+        },
+        {
+          "name": "暴击率",
+          "display": "50.0%"
+        },
+        {
+          "name": "暴击伤害",
+          "display": "100.0%"
+        },
+        {
+          "name": "能量恢复效率",
+          "display": "100.0%"
+        }
+      ],
+      "skill_levels": {
+        "普攻": 10,
+        "战技": 10,
+        "终结技": 10,
+        "天赋": 10
+      }
+    },
+    {
+      "name": "布洛妮娅",
+      "id": "1101",
+      "level": 80,
+      "eidolon": 0,
+      "light_cone_id": null,
+      "light_cone_superimposition": 0,
+      "relic_set_counts": {},
+      "disabled_traces": [],
+      "initial_skill_points": 3,
+      "initial_energy": 0,
+      "stats": [
+        {
+          "name": "生命值",
+          "display": "3000"
+        },
+        {
+          "name": "攻击力",
+          "display": "2000"
+        },
+        {
+          "name": "速度",
+          "display": "115.0"
+        },
+        {
+          "name": "暴击率",
+          "display": "50.0%"
+        },
+        {
+          "name": "暴击伤害",
+          "display": "100.0%"
+        },
+        {
+          "name": "能量恢复效率",
+          "display": "100.0%"
+        }
+      ],
+      "skill_levels": {
+        "普攻": 10,
+        "战技": 10,
+        "终结技": 10,
+        "天赋": 10
+      }
+    },
+    {
+      "name": "娜塔莎",
+      "id": "1105",
+      "level": 80,
+      "eidolon": 0,
+      "light_cone_id": null,
+      "light_cone_superimposition": 0,
+      "relic_set_counts": {},
+      "disabled_traces": [],
+      "initial_skill_points": 3,
+      "initial_energy": 0,
+      "stats": [
+        {
+          "name": "生命值",
+          "display": "3000"
+        },
+        {
+          "name": "攻击力",
+          "display": "2000"
+        },
+        {
+          "name": "速度",
+          "display": "110.0"
+        },
+        {
+          "name": "暴击率",
+          "display": "50.0%"
+        },
+        {
+          "name": "暴击伤害",
+          "display": "100.0%"
+        },
+        {
+          "name": "能量恢复效率",
+          "display": "100.0%"
+        }
+      ],
+      "skill_levels": {
+        "普攻": 10,
+        "战技": 10,
+        "终结技": 10,
+        "天赋": 10
+      }
+    }
+  ],
+  "enemy": {
+    "enemy_id": "training_v1",
+    "level": 80,
+    "defense": 1000,
+    "resistances": {
+      "fire": 0.0,
+      "ice": 0.0,
+      "lightning": 0.0,
+      "physical": 0.0,
+      "wind": 0.0,
+      "quantum": 0.0,
+      "imaginary": 0.0
+    },
+    "weakness": [],
+    "toughness": 120,
+    "max_hp": 1000000,
+    "speed": 100,
+    "can_be_killed": false,
+    "enemy_attacks_deal_damage": false,
+    "enemy_attack_damage_modeled": false,
+    "debuffs_applied_by_enemy": [],
+    "summons": []
+  },
+  "initial_state": {
+    "skill_points": 3,
+    "energy": {
+      "1003": 0,
+      "1202": 0,
+      "1101": 0,
+      "1105": 0
+    },
+    "buffs": [],
+    "cooldowns": {},
+    "enemy_hp": 1000000
+  },
+  "objective": {
+    "type": "expected_damage_in_window",
+    "av_window": 150.0
+  },
+  "random": {
+    "crit_model": "expected",
+    "seed": null
+  },
+  "assumptions": [
+    "enemy does not attack/deal damage/debuff; no lethal damage",
+    "P1 pure healing/cleanse/shield not in damage objective",
+    "P2 break/DoT/elation/memoria/enemy-damage/energy-on-being-hit not triggered in this slice",
+    "Bronya eidolon=0 so no proc; Himeko trace 1003101 disabled so no DoT; Himeko LC and relic4 excluded (partial)"
+  ],
+  "excluded_mechanics": [
+    "weakness_break",
+    "dot",
+    "elation",
+    "memoria",
+    "enemy_attack_damage",
+    "energy_on_hit",
+    "being_hit_debuff",
+    "proc",
+    "himeko_light_cone_break_bonus",
+    "relic115_4pc_ambiguous"
+  ],
+  "unmodeled_for_request": []
+}

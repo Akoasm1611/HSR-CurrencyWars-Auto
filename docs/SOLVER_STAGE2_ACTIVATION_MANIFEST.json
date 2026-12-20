@@ -1,0 +1,370 @@
+{
+  "slice_id": "classic_four_exact_slice_v1",
+  "generated_by": "slice_config.activation_manifest + explicit disabled list",
+  "active_count": 31,
+  "status_counts": {
+    "E": 26,
+    "N": 5,
+    "P": 0,
+    "U": 0
+  },
+  "validate_failures": [],
+  "active_entries": [
+    {
+      "path": "characters[0].skills.100301",
+      "kind": "skill",
+      "character_id": "1003",
+      "ref": "100301",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[0].skills.100302",
+      "kind": "skill",
+      "character_id": "1003",
+      "ref": "100302",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[0].skills.100303",
+      "kind": "skill",
+      "character_id": "1003",
+      "ref": "100303",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[0].skills.100304",
+      "kind": "skill",
+      "character_id": "1003",
+      "ref": "100304",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[0].traces.1003102",
+      "kind": "trace",
+      "character_id": "1003",
+      "ref": "1003102",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[0].traces.1003103",
+      "kind": "trace",
+      "character_id": "1003",
+      "ref": "1003103",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[0].relic.115.2",
+      "kind": "relic_set",
+      "character_id": "1003",
+      "ref": "115:2",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[1].skills.120201",
+      "kind": "skill",
+      "character_id": "1202",
+      "ref": "120201",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[1].skills.120202",
+      "kind": "skill",
+      "character_id": "1202",
+      "ref": "120202",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[1].skills.120203",
+      "kind": "skill",
+      "character_id": "1202",
+      "ref": "120203",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[1].skills.120204",
+      "kind": "skill",
+      "character_id": "1202",
+      "ref": "120204",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[1].traces.1202101",
+      "kind": "trace",
+      "character_id": "1202",
+      "ref": "1202101",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[1].traces.1202102",
+      "kind": "trace",
+      "character_id": "1202",
+      "ref": "1202102",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[1].traces.1202103",
+      "kind": "trace",
+      "character_id": "1202",
+      "ref": "1202103",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[1].eidolons.E1",
+      "kind": "eidolon",
+      "character_id": "1202",
+      "ref": "E1",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[1].eidolons.E2",
+      "kind": "eidolon",
+      "character_id": "1202",
+      "ref": "E2",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[1].light_cone.21018",
+      "kind": "light_cone",
+      "character_id": "1202",
+      "ref": "21018",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[2].skills.110101",
+      "kind": "skill",
+      "character_id": "1101",
+      "ref": "110101",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[2].skills.110102",
+      "kind": "skill",
+      "character_id": "1101",
+      "ref": "110102",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[2].skills.110103",
+      "kind": "skill",
+      "character_id": "1101",
+      "ref": "110103",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[2].skills.110104",
+      "kind": "skill",
+      "character_id": "1101",
+      "ref": "110104",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[2].traces.1101101",
+      "kind": "trace",
+      "character_id": "1101",
+      "ref": "1101101",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[2].traces.1101102",
+      "kind": "trace",
+      "character_id": "1101",
+      "ref": "1101102",
+      "status": "N",
+      "裁定": "不适用/面板",
+      "affects_objective": false
+    },
+    {
+      "path": "characters[2].traces.1101103",
+      "kind": "trace",
+      "character_id": "1101",
+      "ref": "1101103",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[3].skills.110501",
+      "kind": "skill",
+      "character_id": "1105",
+      "ref": "110501",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[3].skills.110502",
+      "kind": "skill",
+      "character_id": "1105",
+      "ref": "110502",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[3].skills.110503",
+      "kind": "skill",
+      "character_id": "1105",
+      "ref": "110503",
+      "status": "E",
+      "裁定": "已执行",
+      "affects_objective": true
+    },
+    {
+      "path": "characters[3].skills.110504",
+      "kind": "skill",
+      "character_id": "1105",
+      "ref": "110504",
+      "status": "N",
+      "裁定": "不适用/面板",
+      "affects_objective": false,
+      "rationale": "P1 低血量治疗加成：纯治疗向，不影响当前无致死伤害fixture的伤害目标函数"
+    },
+    {
+      "path": "characters[3].traces.1105101",
+      "kind": "trace",
+      "character_id": "1105",
+      "ref": "1105101",
+      "status": "N",
+      "裁定": "不适用/面板",
+      "affects_objective": false
+    },
+    {
+      "path": "characters[3].traces.1105102",
+      "kind": "trace",
+      "character_id": "1105",
+      "ref": "1105102",
+      "status": "N",
+      "裁定": "不适用/面板",
+      "affects_objective": false
+    },
+    {
+      "path": "characters[3].traces.1105103",
+      "kind": "trace",
+      "character_id": "1105",
+      "ref": "1105103",
+      "status": "N",
+      "裁定": "不适用/面板",
+      "affects_objective": false
+    }
+  ],
+  "disabled_or_out_of_slice": [
+    {
+      "path": "characters[...].traces.1003101",
+      "status": "U",
+      "ref": "1003101",
+      "裁定": "disabled_traces 显式禁用",
+      "reason": "灼烧DoT属P2 unmodeled"
+    },
+    {
+      "path": "characters[...].relic.115.4",
+      "status": "P",
+      "ref": "115:4",
+      "裁定": "不装备4件（仅2件），语义待确认"
+    },
+    {
+      "path": "characters[...].light_cone.23000",
+      "status": "P",
+      "ref": "23000",
+      "裁定": "不装备光锥；击破增伤P2"
+    },
+    {
+      "path": "characters[1].eidolons.E3",
+      "status": "N",
+      "ref": "E3",
+      "裁定": "未启用（eidolon=2）",
+      "reason": "等级加成未启用/不适用，切片eidolon=2"
+    },
+    {
+      "path": "characters[1].eidolons.E4",
+      "status": "U",
+      "ref": "E4",
+      "裁定": "未启用（eidolon=2）",
+      "reason": "未接入；切片未启用E4/E6"
+    },
+    {
+      "path": "characters[1].eidolons.E5",
+      "status": "N",
+      "ref": "E5",
+      "裁定": "未启用（eidolon=2）",
+      "reason": "等级加成未启用/不适用，切片eidolon=2"
+    },
+    {
+      "path": "characters[1].eidolons.E6",
+      "status": "U",
+      "ref": "E6",
+      "裁定": "未启用（eidolon=2）",
+      "reason": "未接入；切片未启用E4/E6"
+    },
+    {
+      "path": "characters[...].eidolons.E1",
+      "status": "E",
+      "ref": "E1",
+      "裁定": "未启用（eidolon=0，proc会阻断exact）"
+    },
+    {
+      "path": "characters[...].eidolons.E1",
+      "status": "U",
+      "ref": "E1",
+      "裁定": "未启用（eidolon=0）",
+      "reason": "P1治疗向，未接入"
+    }
+  ],
+  "verdict": "启用机制中无 U/P 项；所有启用项为 E 或 N（P1/面板不适用）。切片外未启用项保留证据；不得将 P/U 项计入 E。",
+  "global_vs_slice_note": "全局完整度报告 E=28 与 slice_active E=26 差异=2：全局E包含停云星魂E4与E6（已实现，但exact_slice eidolon=2未启用）；不是统计口径冲突。全局N=90是全角色池机制表；slice active N=5是该切片激活项中面板/不适用项。",
+  "e4_e6_verification": {
+    "status": "停云E4/E6已实现并计入全局E；全局E28 vs 切片E26差异=2正是E4/E6（切片eidolon=2未启用）",
+    "tests": [
+      "test_eidolon_level_gate_is_read_from_account_config_and_not_assumed",
+      "test_proc_cooldown_one_turn_and_sp_cap"
+    ],
+    "eidolon_min": {
+      "E4": 4,
+      "E6": 6
+    },
+    "gate": "按UnitConfig.eidolon动态门控；切片eidolon=2不启用E4/E6，不表示未实现"
+  }
+}
